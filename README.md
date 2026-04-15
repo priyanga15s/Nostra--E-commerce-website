@@ -56,7 +56,7 @@ This project is ideal for beginners learning frontend development and building r
 
 ---
 
-9. Technologies Used
+ Technologies Used
 
 * **HTML5** – Structure
 * **CSS3** – Styling & layout
@@ -66,7 +66,7 @@ This project is ideal for beginners learning frontend development and building r
 
 ---
 
-10. Project Structure
+ Project Structure
 
 ```
 Nostra/
