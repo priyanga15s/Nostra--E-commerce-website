@@ -96,4 +96,11 @@ Nostra/
 4. Run using **Live Server** or open in browser
 
 ---
+**Home Page**
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/6fa820a0-e3be-4e38-8bb7-7a13da38ca14" />
+**Collections Page**
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/65c3437f-fe04-44a0-b858-b4ffd149de18" />
+**Contact Page**
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/9684cee1-ba62-4983-94df-18a509c2efce" />
+
+
